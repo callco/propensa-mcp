@@ -59,6 +59,6 @@ A Propensa account. Sign up at https://www.propensa.com.
 
 ## Support
 
-Questions or issues: nate@swifton.com, or open an issue in this repository.
+Questions or issues: support@propensa.com, or open an issue in this repository.
 
 Propensa is operated by Swifton Digital, Draper, Utah.
